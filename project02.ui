@@ -1,0 +1,392 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>730</width>
+    <height>635</height>
+   </rect>
+  </property>
+  <property name="minimumSize">
+   <size>
+    <width>730</width>
+    <height>635</height>
+   </size>
+  </property>
+  <property name="maximumSize">
+   <size>
+    <width>730</width>
+    <height>635</height>
+   </size>
+  </property>
+  <property name="windowTitle">
+   <string>Project 2</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <widget class="QLabel" name="label_title">
+    <property name="geometry">
+     <rect>
+      <x>10</x>
+      <y>0</y>
+      <width>181</width>
+      <height>41</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <pointsize>18</pointsize>
+     </font>
+    </property>
+    <property name="text">
+     <string>Recipe Manager</string>
+    </property>
+   </widget>
+   <widget class="QTabWidget" name="tabs_recipe">
+    <property name="geometry">
+     <rect>
+      <x>40</x>
+      <y>40</y>
+      <width>641</width>
+      <height>551</height>
+     </rect>
+    </property>
+    <property name="currentIndex">
+     <number>0</number>
+    </property>
+    <widget class="QWidget" name="tab_collection">
+     <attribute name="title">
+      <string>Recipe Collection</string>
+     </attribute>
+     <widget class="QLineEdit" name="input_search">
+      <property name="geometry">
+       <rect>
+        <x>20</x>
+        <y>20</y>
+        <width>411</width>
+        <height>20</height>
+       </rect>
+      </property>
+      <property name="placeholderText">
+       <string>Search recipe names</string>
+      </property>
+     </widget>
+     <widget class="QPushButton" name="pushButton">
+      <property name="geometry">
+       <rect>
+        <x>450</x>
+        <y>20</y>
+        <width>75</width>
+        <height>23</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>Search</string>
+      </property>
+     </widget>
+     <widget class="QPushButton" name="pushButton_2">
+      <property name="geometry">
+       <rect>
+        <x>540</x>
+        <y>20</y>
+        <width>75</width>
+        <height>23</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>Clear</string>
+      </property>
+     </widget>
+     <widget class="QLabel" name="label_recipe_list">
+      <property name="geometry">
+       <rect>
+        <x>20</x>
+        <y>50</y>
+        <width>81</width>
+        <height>16</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>Saved Recipes</string>
+      </property>
+     </widget>
+     <widget class="QListWidget" name="list_recipes">
+      <property name="geometry">
+       <rect>
+        <x>20</x>
+        <y>80</y>
+        <width>256</width>
+        <height>381</height>
+       </rect>
+      </property>
+     </widget>
+     <widget class="QLabel" name="label_recipe_details">
+      <property name="geometry">
+       <rect>
+        <x>300</x>
+        <y>50</y>
+        <width>81</width>
+        <height>16</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>Recipe Details</string>
+      </property>
+     </widget>
+     <widget class="QPlainTextEdit" name="output_recipe">
+      <property name="geometry">
+       <rect>
+        <x>300</x>
+        <y>80</y>
+        <width>311</width>
+        <height>381</height>
+       </rect>
+      </property>
+      <property name="readOnly">
+       <bool>true</bool>
+      </property>
+     </widget>
+     <widget class="QLabel" name="label_collection_message">
+      <property name="geometry">
+       <rect>
+        <x>20</x>
+        <y>480</y>
+        <width>591</width>
+        <height>31</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>No recipes found</string>
+      </property>
+     </widget>
+    </widget>
+    <widget class="QWidget" name="tab_ad">
+     <attribute name="title">
+      <string>Add Recipe</string>
+     </attribute>
+     <widget class="QLineEdit" name="input_name">
+      <property name="geometry">
+       <rect>
+        <x>20</x>
+        <y>30</y>
+        <width>571</width>
+        <height>20</height>
+       </rect>
+      </property>
+      <property name="placeholderText">
+       <string>Recipe name</string>
+      </property>
+     </widget>
+     <widget class="QComboBox" name="combo_category">
+      <property name="geometry">
+       <rect>
+        <x>20</x>
+        <y>80</y>
+        <width>281</width>
+        <height>22</height>
+       </rect>
+      </property>
+      <item>
+       <property name="text">
+        <string>Select Category</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>Breakfast</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>Lunch</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>Dinner</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>Dessert</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>Snack</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>Drink</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>Other</string>
+       </property>
+      </item>
+     </widget>
+     <widget class="QComboBox" name="combo_difficulty">
+      <property name="geometry">
+       <rect>
+        <x>310</x>
+        <y>80</y>
+        <width>281</width>
+        <height>22</height>
+       </rect>
+      </property>
+      <item>
+       <property name="text">
+        <string>Select Difficulty</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>Beginner</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>Intermediate</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>Advanced </string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>Professional</string>
+       </property>
+      </item>
+     </widget>
+     <widget class="QLineEdit" name="input_prep_time">
+      <property name="geometry">
+       <rect>
+        <x>20</x>
+        <y>130</y>
+        <width>281</width>
+        <height>20</height>
+       </rect>
+      </property>
+      <property name="placeholderText">
+       <string>Prep time (minutes)</string>
+      </property>
+     </widget>
+     <widget class="QLineEdit" name="input_servings">
+      <property name="geometry">
+       <rect>
+        <x>310</x>
+        <y>130</y>
+        <width>281</width>
+        <height>20</height>
+       </rect>
+      </property>
+      <property name="placeholderText">
+       <string>Number of servings</string>
+      </property>
+     </widget>
+     <widget class="QPlainTextEdit" name="input_ingredients">
+      <property name="geometry">
+       <rect>
+        <x>20</x>
+        <y>180</y>
+        <width>571</width>
+        <height>101</height>
+       </rect>
+      </property>
+      <property name="placeholderText">
+       <string>- Ingredient 1
+- Ingredient 2
+...</string>
+      </property>
+     </widget>
+     <widget class="QPlainTextEdit" name="input_instructions">
+      <property name="geometry">
+       <rect>
+        <x>20</x>
+        <y>310</y>
+        <width>571</width>
+        <height>101</height>
+       </rect>
+      </property>
+      <property name="placeholderText">
+       <string>- Instruction 1
+- Instruction 2
+...</string>
+      </property>
+     </widget>
+     <widget class="QPlainTextEdit" name="input_notes">
+      <property name="geometry">
+       <rect>
+        <x>20</x>
+        <y>430</y>
+        <width>571</width>
+        <height>41</height>
+       </rect>
+      </property>
+      <property name="placeholderText">
+       <string>Notes (optional)</string>
+      </property>
+     </widget>
+     <widget class="QPushButton" name="button_clear_form">
+      <property name="geometry">
+       <rect>
+        <x>420</x>
+        <y>490</y>
+        <width>75</width>
+        <height>23</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>Clear Form</string>
+      </property>
+     </widget>
+     <widget class="QPushButton" name="button_add">
+      <property name="geometry">
+       <rect>
+        <x>510</x>
+        <y>490</y>
+        <width>75</width>
+        <height>23</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>Add Recipe</string>
+      </property>
+     </widget>
+     <widget class="QLabel" name="label_add_message">
+      <property name="geometry">
+       <rect>
+        <x>20</x>
+        <y>490</y>
+        <width>361</width>
+        <height>21</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string/>
+      </property>
+     </widget>
+    </widget>
+   </widget>
+  </widget>
+  <widget class="QMenuBar" name="menubar">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>730</width>
+     <height>21</height>
+    </rect>
+   </property>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
